@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://crochet-journal-guide.vercel.app/sitemap.xml
+Sitemap: https://crochet-journal-guide.liotar2031-14f.workers.dev/sitemap.xml
